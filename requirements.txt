@@ -1,0 +1,11 @@
+agno==2.9.0
+groq
+python-dotenv
+sqlalchemy[asyncio]
+yfinance
+ddgs
+arxiv
+pypdf
+youtube-transcript-api
+streamlit
+rich
